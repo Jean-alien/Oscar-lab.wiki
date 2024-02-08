@@ -21,12 +21,28 @@
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/65423711-3fcb-45dc-8852-a4555bad2ec9)
 
 #7. Install express js.
+
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/685cb679-d7d2-4ad9-8d80-b60a3a3e6f76)
 
-#8. You could create a new branch and switch to that.
+#8. Install ejs.
+
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/722e7946-0fe5-4208-b095-50c89b08c1be)
+
+#9. Install npm.
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/9f71bc0d-1ed9-445e-88c5-2aa67acee4e1)
+
+
+#10. Install nodemon (if you want to autostart the node).
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/99038520-0fb6-4ab8-83ad-82e8b809401a)
+
+#11. You can run your node by typing...
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/43dc60b2-9528-40a8-9cf3-a96ac68aa6d5)
+
+
+#12. You could create a new branch and switch to that.
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/eba25809-0136-420a-984c-b4b731bcfb5f)
 
-#9. Open up your _app.js_ and write. (source: https://www.npmjs.com/package/express)
+#13. create an _app.js_ and write a code as follows. (source: https://www.npmjs.com/package/express)
 
 ````javascript
 
