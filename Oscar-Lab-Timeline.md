@@ -49,6 +49,8 @@
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/eba25809-0136-420a-984c-b4b731bcfb5f)
 
 #13. create an _app.js_ and write a code as follows. 
+* This code defines the app listening on port 5500. If it is successfully connected, it sends out a message on the console.
+* This code also sets EJS as the view engine for the Express application and it will send the view to the user run by the view engine. 
 
 (source: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application?utm_medium=affiliates&utm_source=impact&utm_campaign=123201&utm_content=234017&irgwc=1&irclickid=XQuwnQw-3xyPUCywlIR00XKGUkHwNCyaQxdvQY0)
 
@@ -82,18 +84,18 @@ app.get('/send', function (req, res) {
     res.send('Hello World from Express <br><a href="/">home</a>')
 })
 
-// app.listen(3000)
-
 app.listen(port, () => {
   console.log(`nov app listening on port ${port}`)
 })
 
 ````
 
+
 #14. Create a views directory
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/75d9a96b-ffd7-4fdd-9ec2-199e4d7214b2)
 
-#15. Create an index.ejs under views directory and type the following code 
+#15. Create an index.ejs under the views directory and type the following code.
+* This code posts your personality test result in HTML format. 
 
 ````javascript
 <!DOCTYPE html>
