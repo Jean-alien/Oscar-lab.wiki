@@ -124,11 +124,16 @@ app.listen(port, () => {
 
 #18. Add a message to modified files.
 
-![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/712298c9-e5f1-46b8-8070-8113fa602045)
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/fad6504f-a59e-4e3c-8949-1db7e6d3a6bc)
 
 #19. Push modified files to GitHub. 
 
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/f5caf39f-3f8f-4baf-ab18-43b894bf0581)
+
+#20. You can see the files uploaded on my GitHub repository. 
+
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/eb31b12c-40fd-418a-be02-b1c3666712bf)
+
 
 
 
