@@ -107,7 +107,22 @@ app.listen(port, () => {
 </html>
 ````
 
-#16. 
+#16. Check the Modification status. 
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/9ee0e719-e8a2-4aa8-b1b0-f8ce23a7ed78)
+
+#17. Save all modifications.
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/44489297-8564-4647-8c95-4ab1ae9599a7)
+
+#18. Add a message to modified files.
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/712298c9-e5f1-46b8-8070-8113fa602045)
+
+#19. Push modified files to GitHub. 
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/f5caf39f-3f8f-4baf-ab18-43b894bf0581)
+
+
+
+
+
 
 
 
