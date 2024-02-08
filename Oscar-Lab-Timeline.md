@@ -42,29 +42,72 @@
 #12. You could create a new branch and switch to that.
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/eba25809-0136-420a-984c-b4b731bcfb5f)
 
-#13. create an _app.js_ and write a code as follows. (source: https://www.npmjs.com/package/express)
+#13. create an _app.js_ and write a code as follows. 
+(source: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application?utm_medium=affiliates&utm_source=impact&utm_campaign=123201&utm_content=234017&irgwc=1&irclickid=XQuwnQw-3xyPUCywlIR00XKGUkHwNCyaQxdvQY0)
 
 ````javascript
 
 const express = require('express')
 const app = express()
 const port = process.env.PORT || 5500;
+// set the view engine to ejs
+let path = require('path');
+app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
 
-app.get('/', (req, res) => {
-  res.send(`
-  <h1>Type 9: "Peacemaker"</h1>
-  <p>I am Type Nine, which is known as a mediator of a group!</p>
-`);
+// use res.render to load up an ejs view file
+
+let myTypeServer = "a Peacemaker";
+
+app.get('/', function(req, res) {
+
+  res.render('index', {
+   
+    myTypeClient: myTypeServer 
+
+  });
+  
+});
+
+
+app.get('/send', function (req, res) {
+  
+    res.send('Hello World from Express <br><a href="/">home</a>')
 })
 
+// app.listen(3000)
+
 app.listen(port, () => {
-  console.log(`mike app listening on port ${port}`)
+  console.log(`nov app listening on port ${port}`)
 })
 
 ````
 
-#10. Run the app.js. You can verify it is running. 
-![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/d1649635-1f01-43e7-b8e6-328179d80681)
+#14. Create a view directory
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/75d9a96b-ffd7-4fdd-9ec2-199e4d7214b2)
+
+#15. Create an index.ejs under view directory and type the following code 
+
+````javascript
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+</head>
+<h1><center>Hello World from Express</center></h1>
+<body>
+    <main>
+        <h2><center>I'm Kaitlin Renfroe</center></h2>
+        <h3>Enneagram Test Results:</h3>
+            <p><li> I am a type one on the Enneagram test</li>
+            <li>Type one people have a good eye for detail when working in dev groups</li>
+            <li>Type one people need to watch out for being too worried about making a mistake when working in dev groups</li></p> 
+    </main>
+  </body>
+</html>
+````
+
+#16. 
 
 
 
