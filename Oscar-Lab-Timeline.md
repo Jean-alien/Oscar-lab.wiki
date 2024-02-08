@@ -83,10 +83,10 @@ app.listen(port, () => {
 
 ````
 
-#14. Create a view directory
+#14. Create a views directory
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/75d9a96b-ffd7-4fdd-9ec2-199e4d7214b2)
 
-#15. Create an index.ejs under view directory and type the following code 
+#15. Create an index.ejs under views directory and type the following code 
 
 ````javascript
 <!DOCTYPE html>
