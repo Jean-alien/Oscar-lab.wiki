@@ -15,9 +15,11 @@
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/c871ea6f-bba2-42e6-84fc-49de9c83131a)
 
 #5. You can see the repository created. 
+
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/fad5fe9a-28d8-4135-a3e1-2a80055effff)
 
 #6. Launch npm package. You would find _package.json_ cloned. 
+
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/65423711-3fcb-45dc-8852-a4555bad2ec9)
 
 #7. Install express js.
@@ -29,20 +31,25 @@
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/722e7946-0fe5-4208-b095-50c89b08c1be)
 
 #9. Install npm.
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/9f71bc0d-1ed9-445e-88c5-2aa67acee4e1)
 
 
 #10. Install nodemon (if you want to autostart the node).
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/99038520-0fb6-4ab8-83ad-82e8b809401a)
 
 #11. You can run your node by typing...
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/43dc60b2-9528-40a8-9cf3-a96ac68aa6d5)
 
 
 #12. You could create a new branch and switch to that.
+
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/eba25809-0136-420a-984c-b4b731bcfb5f)
 
 #13. create an _app.js_ and write a code as follows. 
+
 (source: https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application?utm_medium=affiliates&utm_source=impact&utm_campaign=123201&utm_content=234017&irgwc=1&irclickid=XQuwnQw-3xyPUCywlIR00XKGUkHwNCyaQxdvQY0)
 
 ````javascript
@@ -108,12 +115,15 @@ app.listen(port, () => {
 ````
 
 #16. Check the Modification status. 
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/9ee0e719-e8a2-4aa8-b1b0-f8ce23a7ed78)
 
 #17. Save all modifications.
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/44489297-8564-4647-8c95-4ab1ae9599a7)
 
 #18. Add a message to modified files.
+
 ![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/712298c9-e5f1-46b8-8070-8113fa602045)
 
 #19. Push modified files to GitHub. 
