@@ -1,18 +1,18 @@
-#1. Go to your GitHub repository and copy the link to your repository. 
+**#1**. Go to your GitHub repository and copy the link to your repository. 
 
-![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/1a2f64b1-8d7d-43d2-8765-ca2f202d3ec2)
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/6e528950-327f-433d-8452-b0564f29e86e)
 
-#2. Open up your VSCode and go to Git Bash Terminal.
+**#2**. Open up your VSCode and go to Git Bash Terminal.
 
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/58ca9fb2-69be-4a24-bb4f-c682d787d76f)
 
-#3. From the Terminal, go to the repository folder on your local computer.
+**#3**. From the Terminal, go to the repository directory on your local computer.
 
 ![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/ae448343-a4b0-4084-b39a-959092c870ea)
 
-#4. Clone your GitHub Repository. 
+#4. Clone your GitHub Repository to your local directory. 
 
-![image](https://github.com/barrycumbie/solid-fishstick-snowcats/assets/156375391/c871ea6f-bba2-42e6-84fc-49de9c83131a)
+![image](https://github.com/Jean-alien/Oscar-lab/assets/156375391/8d82d0b6-4d20-481a-b65d-0600f5085473)
 
 #5. You can see the repository created. 
 
